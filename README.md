@@ -1,4 +1,4 @@
-# # Proyecto final - Análisis de vehículos usados
+# Proyecto final - Análisis de vehículos usados
 
 ## Descripción del proyecto
 
